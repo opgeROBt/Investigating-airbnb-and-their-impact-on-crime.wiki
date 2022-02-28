@@ -6,7 +6,6 @@ Welcome to the dPrep-Team-8-investigating-airbnb wiki!
 **Topics that have been discussed**
 - we worked out how to use the R and Python API (currently focusing on R) and add the filters. we had some issues but were able to figure it out 
 - figure out how to stich the datasets together 
-- 
 
 **To do's**
 - create one dataset using rbind and save it to the data folder 
