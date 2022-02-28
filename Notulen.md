@@ -23,8 +23,6 @@ Welcome to the dPrep-Team-8-investigating-airbnb wiki!
 2.	AirBnB and safety / crime rates in neighborhoods.
 3.	AirBnB and weather data about booking rates and or cancellation. 
 
-
-# dPrep meeting 16-02-2022 | picking a topic
-•	Ask Hannes about our two subjects and the necessary data sets for this. And what kind of analysis we can do. We will do this in the lecture of 17-02-2022.
+Ask Hannes about our two subjects and the necessary data sets for this. And what kind of analysis we can do. We will do this in the lecture of 17-02-2022.
 
 
