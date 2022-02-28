@@ -12,6 +12,8 @@ Welcome to the dPrep-Team-8-investigating-airbnb wiki!
 - join the airbnb dataset with the police dataset on the neighboorhood level 
 - map the crime codes to the crimenames for easier understanding
 - Create the concept of the readme based on the framework provided by Hannes his paper 
+- prepare for the next group activity of the lecture (present/show your code) 
+
 
 
 # dPrep meeting 16-02-2022 | picking a topic
