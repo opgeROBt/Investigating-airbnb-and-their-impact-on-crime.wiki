@@ -1,8 +1,6 @@
 Welcome to the dPrep-Team-8-investigating-airbnb wiki!
 
 
-
-
 # dPrep meeting 28-02-2022 | working on the collection of data
 
 **Topics that have been discussed**
@@ -13,7 +11,8 @@ Welcome to the dPrep-Team-8-investigating-airbnb wiki!
 **To do's**
 - create one dataset using rbind and save it to the data folder 
 - join the airbnb dataset with the police dataset on the neighboorhood level 
--  map the crime codes to the crimenames for easier understanding
+- map the crime codes to the crimenames for easier understanding
+- Create the concept of the readme based on the framework provided by Hannes his paper 
 
 
 # dPrep meeting 16-02-2022 | picking a topic
